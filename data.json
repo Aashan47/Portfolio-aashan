@@ -47,7 +47,7 @@
         "Hybrid search with reranking finds the right runbook in the top 5 for 0.967 of held-out queries, against 0.817 for keyword search",
         "Reported plainly: the evidence check did not score higher than the same model with the same tools on these sets"
       ],
-      "deployment": "Live demo with private replays of recorded incidents. Next.js 16 and durable workflows on Vercel; MCP servers, runner and shop on a small VM behind a Cloudflare tunnel; Postgres with pgvector on Neon; OpenTelemetry traces in Jaeger; a holdline gate on the held-out results in CI. Open source (MIT).",
+      "deployment": "Live demo with private replays of recorded incidents. Next.js 16 and durable workflows on Vercel; MCP servers, runner and shop on a small VM behind a Cloudflare tunnel; Postgres with pgvector on Neon; OpenTelemetry traces in Jaeger; a holdline gate on the held-out results in CI.",
       "tags": [
         "AI agents",
         "MCP",
@@ -65,10 +65,6 @@
         {
           "label": "Live demo",
           "url": "https://greenlight.aashanjaved.com"
-        },
-        {
-          "label": "Code",
-          "url": "https://github.com/Aashan47/greenlight"
         }
       ],
       "image": "assets/img/greenlight.jpg",

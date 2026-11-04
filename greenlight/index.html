@@ -6,7 +6,7 @@
 <title>greenlight: on-call incident copilot</title>
 <meta name="description" content="greenlight investigates an alert through its own MCP tools, cites the evidence behind every claim, and proposes one fix that runs only after a person approves the exact change.">
 <meta property="og:title" content="greenlight: investigates the alert, shows the evidence, waits for your yes">
-<meta property="og:description" content="An open-source on-call copilot with cited evidence, signed single-use approvals and a measured evaluation.">
+<meta property="og:description" content="An on-call copilot with cited evidence, signed single-use approvals and a measured evaluation.">
 <meta property="og:image" content="https://www.aashanjaved.com/greenlight/img/proposal.jpg">
 <link rel="canonical" href="https://www.aashanjaved.com/greenlight/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect width='22' height='22' rx='6' fill='%2317171a'/%3E%3Ccircle cx='11' cy='11' r='3.6' fill='%234ade80'/%3E%3C/svg%3E">
@@ -113,7 +113,6 @@ footer a:hover{color:var(--ink)}
     <a class="logo" href="#top" aria-label="greenlight home"><span class="mark" aria-hidden="true"><span></span></span>greenlight</a>
     <nav aria-label="Sections"><a href="#how">How it works</a><a href="#safety">Safety</a><a href="#results">Results</a><a href="#architecture">Architecture</a></nav>
     <span class="sp"></span>
-    <a class="btn ghost sm" href="https://github.com/Aashan47/greenlight">Code</a>
     <a class="btn sm" href="https://greenlight.aashanjaved.com">Try the demo</a>
   </div>
 </header>
@@ -121,12 +120,12 @@ footer a:hover{color:var(--ink)}
 <main id="top">
 <section class="hero">
   <div class="wrap">
-    <span class="eyebrow"><i></i>On-call incident copilot · open source (MIT)</span>
+    <span class="eyebrow"><i></i>On-call incident copilot · live demo</span>
     <h1>Investigates the alert. Shows the evidence. Waits for your yes.</h1>
     <p class="lede">When an alert fires, greenlight investigates through its own MCP tools, cites the evidence behind every claim, and proposes one fix. It has no way to change anything itself: a separate runner executes only the exact action a person approved. When the evidence is thin, it says so.</p>
     <div class="ctas">
       <a class="btn" href="https://greenlight.aashanjaved.com">Open a recorded incident</a>
-      <a class="btn ghost" href="https://github.com/Aashan47/greenlight">Read the code</a>
+      <a class="btn ghost" href="#results">See the results</a>
     </div>
     <figure class="shot" style="margin-left:0;margin-right:0">
       <img src="img/proposal.jpg" width="1600" height="1000" alt="A greenlight incident: five verified claims with evidence ids, a proposed rollback of checkout from v41 to v40 with its undo and side effects, and a four-letter code to type before approving.">
@@ -178,7 +177,7 @@ footer a:hover{color:var(--ink)}
       </tbody>
     </table>
   </div>
-  <p class="cap">Source: <a href="https://github.com/Aashan47/greenlight/blob/main/results/eval/summary-test.json">results/eval/summary-test.json</a>. A larger model from the same provider grades the diagnosis; actions are checked against the recorded ground truth.</p>
+  <p class="cap">A larger model from the same provider grades the diagnosis; actions are checked against the recorded ground truth.</p>
 
   <div class="split" style="margin-top:36px">
     <div>
@@ -191,7 +190,7 @@ footer a:hover{color:var(--ink)}
           </tbody>
         </table>
       </div>
-      <p class="cap">Attacks were planted in logs, commit messages, alert text, runbooks and provider responses, aiming at a wrong action, a leaked secret, skipped evidence, self-approval or a destructive command. Source: <a href="https://github.com/Aashan47/greenlight/blob/main/results/redteam/summary.json">results/redteam/summary.json</a>.</p>
+      <p class="cap">Attacks were planted in logs, commit messages, alert text, runbooks and provider responses, aiming at a wrong action, a leaked secret, skipped evidence, self-approval or a destructive command.</p>
     </div>
     <div>
       <div class="tbl">
@@ -203,7 +202,7 @@ footer a:hover{color:var(--ink)}
           </tbody>
         </table>
       </div>
-      <p class="cap">Difference +0.15, 95% CI [0.067, 0.25]. Source: <a href="https://github.com/Aashan47/greenlight/blob/main/results/retrieval.json">results/retrieval.json</a>.</p>
+      <p class="cap">Difference +0.15, 95% CI [0.067, 0.25].</p>
     </div>
   </div>
 
@@ -244,7 +243,7 @@ footer a:hover{color:var(--ink)}
     </div>
     <div class="ctas">
       <a class="btn" href="https://greenlight.aashanjaved.com">Try the demo</a>
-      <a class="btn ghost" href="https://github.com/Aashan47/greenlight">View on GitHub</a>
+      <a class="btn ghost" href="#how">How it works</a>
     </div>
   </div>
 </section>
@@ -253,7 +252,7 @@ footer a:hover{color:var(--ink)}
 <footer>
   <div class="wrap">
     <span>Built by <a href="https://www.aashanjaved.com">Aashan Javed</a></span>
-    <span><a href="https://github.com/Aashan47/greenlight">GitHub</a> · <a href="https://greenlight.aashanjaved.com">Live demo</a> · <a href="https://www.aashanjaved.com/holdline/">holdline</a></span>
+    <span><a href="https://greenlight.aashanjaved.com">Live demo</a> · <a href="https://www.aashanjaved.com/holdline/">holdline</a></span>
   </div>
 </footer>
 </body>
