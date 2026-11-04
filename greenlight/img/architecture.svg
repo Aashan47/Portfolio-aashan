@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b6b73"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#15803d"/></marker>
+    <marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a15c07"/></marker>
+  </defs>
+  <rect width="1200" height="720" fill="#faf9f5"/>
+
+  <text x="40" y="52" font-size="22" font-weight="600" fill="#17171a">greenlight</text>
+  <text x="40" y="78" font-size="14" fill="#6b6b73">The agent can read and propose. Only a person, through the runner, can change anything.</text>
+
+  <!-- Browser -->
+  <rect x="40" y="120" width="190" height="96" rx="12" fill="#fff" stroke="#d4d4cf"/>
+  <text x="58" y="150" font-size="15" font-weight="600" fill="#17171a">Browser</text>
+  <text x="58" y="174" font-size="13" fill="#3f3f46">visitor: replay sandbox</text>
+  <text x="58" y="194" font-size="13" fill="#3f3f46">owner: live shop</text>
+
+  <!-- App -->
+  <rect x="290" y="110" width="400" height="430" rx="16" fill="#f2f2ef" stroke="#e5e5e1"/>
+  <text x="310" y="140" font-size="12" font-weight="600" fill="#6b6b73" letter-spacing="1">APP  ·  NEXT.JS ON VERCEL</text>
+
+  <rect x="310" y="156" width="360" height="104" rx="12" fill="#fff" stroke="#d4d4cf"/>
+  <text x="328" y="184" font-size="15" font-weight="600" fill="#17171a">Durable investigation</text>
+  <text x="328" y="207" font-size="13" fill="#3f3f46">agent rounds as workflow steps</text>
+  <text x="328" y="227" font-size="13" fill="#3f3f46">evidence check, then the gate</text>
+  <text x="328" y="247" font-size="13" fill="#3f3f46">waits for a person (30 min)</text>
+
+  <rect x="310" y="276" width="360" height="84" rx="12" fill="#fff" stroke="#d4d4cf"/>
+  <text x="328" y="304" font-size="15" font-weight="600" fill="#17171a">Models</text>
+  <text x="328" y="327" font-size="13" fill="#3f3f46">investigator: Gemini 3.8 Flash</text>
+  <text x="328" y="347" font-size="13" fill="#3f3f46">claim verifier: Gemini 3.5 Flash-Lite</text>
+
+  <rect x="310" y="376" width="360" height="72" rx="12" fill="#fff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="328" y="404" font-size="15" font-weight="600" fill="#0f5f2d">Approve route</text>
+  <text x="328" y="427" font-size="13" fill="#3f3f46">read-back code, then signs one approval</text>
+
+  <rect x="310" y="464" width="360" height="60" rx="12" fill="#fff" stroke="#d4d4cf"/>
+  <text x="328" y="490" font-size="15" font-weight="600" fill="#17171a">Postgres (Neon)</text>
+  <text x="328" y="511" font-size="13" fill="#3f3f46">incidents, approvals, runbooks + pgvector</text>
+
+  <!-- VM -->
+  <rect x="770" y="110" width="390" height="560" rx="16" fill="#f2f2ef" stroke="#e5e5e1"/>
+  <text x="790" y="140" font-size="12" font-weight="600" fill="#6b6b73" letter-spacing="1">DEMO HOST  ·  VM 2</text>
+
+  <rect x="790" y="156" width="350" height="104" rx="12" fill="#fff" stroke="#d4d4cf"/>
+  <text x="808" y="184" font-size="15" font-weight="600" fill="#17171a">MCP servers (read + propose)</text>
+  <text x="808" y="207" font-size="13" fill="#3f3f46">incident · metrics · logs · changes</text>
+  <text x="808" y="227" font-size="13" fill="#3f3f46">knowledge · actions (validate only)</text>
+  <text x="808" y="247" font-size="13" fill="#3f3f46">live data or a replay sandbox</text>
+
+  <rect x="790" y="276" width="350" height="84" rx="12" fill="#fff" stroke="#d4d4cf"/>
+  <text x="808" y="304" font-size="15" font-weight="600" fill="#17171a">Collector + alert rules</text>
+  <text x="808" y="327" font-size="13" fill="#3f3f46">metrics, logs, events in SQLite</text>
+  <text x="808" y="347" font-size="13" fill="#3f3f46">recorded incidents for replay</text>
+
+  <rect x="790" y="376" width="350" height="72" rx="12" fill="#fff" stroke="#a15c07" stroke-width="1.5"/>
+  <text x="808" y="404" font-size="15" font-weight="600" fill="#a15c07">Action runner</text>
+  <text x="808" y="427" font-size="13" fill="#3f3f46">checks signature, single use, audit log</text>
+
+  <rect x="790" y="464" width="350" height="84" rx="12" fill="#fff" stroke="#d4d4cf"/>
+  <text x="808" y="492" font-size="15" font-weight="600" fill="#17171a">Shopfront</text>
+  <text x="808" y="515" font-size="13" fill="#3f3f46">web → checkout → payments</text>
+  <text x="808" y="535" font-size="13" fill="#3f3f46">real traffic, faults injected by tests</text>
+
+  <rect x="790" y="564" width="350" height="88" rx="12" fill="#fff" stroke="#d4d4cf"/>
+  <text x="808" y="592" font-size="15" font-weight="600" fill="#17171a">Jaeger</text>
+  <text x="808" y="615" font-size="13" fill="#3f3f46">a trace per investigation:</text>
+  <text x="808" y="635" font-size="13" fill="#3f3f46">every tool call and model call</text>
+
+  <!-- arrows -->
+  <path d="M230 168 H 290" stroke="#6b6b73" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <path d="M670 208 H 790" stroke="#15803d" stroke-width="2" fill="none" marker-end="url(#g)"/>
+  <text x="690" y="198" font-size="12" fill="#15803d">MCP · read</text>
+  <path d="M965 260 V 276" stroke="#6b6b73" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <path d="M670 412 H 790" stroke="#a15c07" stroke-width="2" fill="none" marker-end="url(#w)"/>
+  <text x="684" y="402" font-size="12" fill="#a15c07">signed approval</text>
+  <path d="M965 448 V 464" stroke="#a15c07" stroke-width="2" fill="none" marker-end="url(#w)"/>
+  <path d="M1140 506 C 1180 506, 1180 318, 1140 318" stroke="#6b6b73" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <path d="M490 260 V 276" stroke="#6b6b73" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <path d="M490 448 V 464" stroke="#6b6b73" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <path d="M230 200 C 260 200, 270 412, 310 412" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#a)"/>
+  <text x="150" y="300" font-size="12" fill="#3f3f46">a person types</text>
+  <text x="150" y="316" font-size="12" fill="#3f3f46">the code</text>
+
+  <!-- legend -->
+  <rect x="40" y="580" width="690" height="90" rx="12" fill="#fff" stroke="#e5e5e1"/>
+  <line x1="62" y1="610" x2="102" y2="610" stroke="#15803d" stroke-width="2"/>
+  <text x="114" y="614" font-size="13" fill="#3f3f46">reads and proposals: the agent's only reach</text>
+  <line x1="62" y1="642" x2="102" y2="642" stroke="#a15c07" stroke-width="2"/>
+  <text x="114" y="646" font-size="13" fill="#3f3f46">changes: a signed, single-use approval made only after a person confirms</text>
+</svg>

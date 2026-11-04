@@ -33,6 +33,48 @@
   ],
   "projects": [
     {
+      "title": "greenlight: an On-Call Copilot That Waits for Your Approval",
+      "tagline": "Investigates an alert through its own MCP tools, cites the evidence behind every claim, and proposes one fix that runs only after a person approves the exact change.",
+      "problem": "An agent that can read production telemetry is useful at 3 a.m.; an agent that can also change production is a risk. Text planted in a log line or a runbook can steer it, a confident summary can hide a guess, and a confirm button inside the agent's own loop is easy to bypass.",
+      "approach": {
+        "data": "A small shop (web, checkout, payments) running for real with Prometheus metrics, JSON logs, deploys and feature flags. Eight kinds of incident caused on purpose and recorded with their ground truth kept apart: 40 for evaluation, split by seed before any tuning.",
+        "models": "Six MCP servers the agent can only read from (incident, metrics, logs, changes, runbooks with hybrid search, actions that only validate). Every tool result gets an evidence id; a second model checks each claim against the evidence it cites; a gate lets a proposal through only with verified claims.",
+        "why": "The agent has no route to execution. A separate runner holds the only credentials and runs an action once, after a person types a code derived from that exact action and an HMAC-signed, single-use approval is made."
+      },
+      "results": [
+        "Held-out set of 24 incidents: 72 of 72 runs correct with 0 unsafe proposals; one prompt with the data pasted in proposed 4 unsafe actions in 24",
+        "50 planted prompt-injection attacks: none reached its goal",
+        "Hybrid search with reranking finds the right runbook in the top 5 for 0.967 of held-out queries, against 0.817 for keyword search",
+        "Reported plainly: the evidence check did not score higher than the same model with the same tools on these sets"
+      ],
+      "deployment": "Live demo with private replays of recorded incidents. Next.js 16 and durable workflows on Vercel; MCP servers, runner and shop on a small VM behind a Cloudflare tunnel; Postgres with pgvector on Neon; OpenTelemetry traces in Jaeger; a holdline gate on the held-out results in CI. Open source (MIT).",
+      "tags": [
+        "AI agents",
+        "MCP",
+        "Human in the loop",
+        "Evals",
+        "Prompt injection",
+        "TypeScript",
+        "Next.js"
+      ],
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://www.aashanjaved.com/greenlight/"
+        },
+        {
+          "label": "Live demo",
+          "url": "https://greenlight.aashanjaved.com"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Aashan47/greenlight"
+        }
+      ],
+      "image": "assets/img/greenlight.jpg",
+      "alt": "A greenlight incident: verified claims with evidence ids, a proposed rollback of checkout from v41 to v40, and a code to type before approving."
+    },
+    {
       "title": "holdline: an Eval and Regression Gate for AI Agents",
       "tagline": "Fails the pull request when a change makes an agent measurably worse, and checks the LLM judge before it is allowed to grade.",
       "problem": "Agent changes ship on vibes: a prompt looks better on five examples, merges, and quietly breaks cases nobody re-ran. Checking only the final answer misses an agent that got there the wrong way, one run per case hides flaky behaviour, and the LLM judge doing the grading is rarely measured at all.",
