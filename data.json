@@ -404,6 +404,7 @@
       "to": "Present",
       "bullets": [
         "Architected the Large Temperature Model (LTM), a Transformer + Diffusion system forecasting street-level (2 m) air temperature at 10 m spatial resolution across the contiguous United States (CONUS).",
+        "Own the Temperature Simulator, FortyGuard's thermal intelligence layer, end to end: OpenFOAM wind CFD (8-direction solves, Lawson pedestrian comfort maps), an optimisation engine that places trees and shade within a budget (about 7 minutes per study), automated 35-page client reports in about 80 seconds, and a production dashboard and API with about 2,700 tests. Took it into commercial pilots, including a data-centre cooling study estimating $1.2M to $1.6M a year in recovered capacity.",
         "Led technical collaborations with NVIDIA, Nebius and Ecopia. With NVIDIA, built a CorrDiff diffusion-based downscaling model: a 255× spatial amplification (16× finer per axis) taking a 25 km grid to roughly 1.5 km over the San Jose region.",
         "Building geospatial multi-agent systems for the FortyGuard dashboard: LLM-driven agents that turn natural-language questions into climate and heat-exposure analysis.",
         "Raised real-time air-temperature prediction accuracy by 21% and cut prediction variance by 18% on noisy real-world data, with scientific ML pipelines from data ingestion through training, deployment and inference."
